@@ -1,0 +1,112 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.4.0">
+  <diagram id="vpwbUoqZQTWYJ_9AkUV2" name="Página-2">
+    <mxGraphModel dx="1044" dy="645" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bSMkrtUFWeaNBwbr0835-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Fim" vertex="1">
+          <mxGeometry height="80" width="120" x="20" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-18" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Início" vertex="1">
+          <mxGeometry height="80" width="120" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-21" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Verificar a temperatura do dia" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-20" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Abrir aplicativo&lt;div&gt;climático&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-19" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ligar o celular" vertex="1">
+          <mxGeometry height="60" width="120" x="338" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-17" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Pegar o celular" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-11" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Abrir o guarda-roupa" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-15" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-16" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-10" parent="1" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;" value="O clima esta gelado?" vertex="1">
+          <mxGeometry height="80" width="136" x="492" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-26" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Vestir um casaco" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-25" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Vestir roupa leve" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-24" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-28" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;div&gt;O clima esta&lt;div&gt;propício a chuva?&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="310" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-23" parent="1" style="whiteSpace=wrap;html=1;" value="Pegar o guarda-chuva" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-29" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bSMkrtUFWeaNBwbr0835-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-27" parent="1" style="whiteSpace=wrap;html=1;" value="Fechar o guarda-roupa" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-30" edge="1" parent="1" source="bSMkrtUFWeaNBwbr0835-23" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="bSMkrtUFWeaNBwbr0835-27" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="460" />
+            </Array>
+            <mxPoint x="390" y="360" as="sourcePoint" />
+            <mxPoint x="440" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Não" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sim" vertex="1">
+          <mxGeometry height="30" width="60" x="440" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sim" vertex="1">
+          <mxGeometry height="30" width="60" x="368" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Não" vertex="1">
+          <mxGeometry height="30" width="60" x="278" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="bSMkrtUFWeaNBwbr0835-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;Escolher roupa apropriada&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="312" x="258" y="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

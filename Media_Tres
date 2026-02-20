@@ -1,0 +1,90 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.4.0">
+  <diagram id="26T30CGiHxWcR2ewGDdy" name="Página-5">
+    <mxGraphModel dx="1426" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8EW5H25WF28IJk2YsHYl-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;Média de três notas&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="221" x="309" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Fim" vertex="1">
+          <mxGeometry height="80" width="120" x="55" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-22" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Início" vertex="1">
+          <mxGeometry height="80" width="120" x="50" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-20" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-5" parent="1" style="shape=display;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;Exibir: &quot;Digite três números&quot;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="353.5" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-13" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="705" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Ele enviou&amp;nbsp;&lt;div&gt;corretamente?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="630" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-10" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-15" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Divida o resultado da soma por 3" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-9" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Some todos os números recebidos" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-21" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Crie um armazenamento para &quot;Resultado&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="D-R5vOLDdmietQc2loBh-2" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-14" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Guarde na variável de &quot;Resultados&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-19" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-18" parent="1" style="shape=manualInput;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;Receba três números" vertex="1">
+          <mxGeometry height="70" width="96" x="504" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-24" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-6" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=60;entryDy=0;entryPerimeter=0;" target="8EW5H25WF28IJk2YsHYl-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="705" y="110" />
+              <mxPoint x="414" y="110" />
+            </Array>
+            <mxPoint x="460" y="320" as="sourcePoint" />
+            <mxPoint x="400" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Não" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Sim" vertex="1">
+          <mxGeometry height="30" width="60" x="690" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="D-R5vOLDdmietQc2loBh-1" edge="1" parent="1" source="8EW5H25WF28IJk2YsHYl-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="8EW5H25WF28IJk2YsHYl-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8EW5H25WF28IJk2YsHYl-27" parent="1" style="shape=display;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; Exibir a mensagem: &quot;A média é /Resultados&quot;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="115" x="57.5" y="260" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
